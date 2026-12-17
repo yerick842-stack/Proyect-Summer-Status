@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" role="img" aria-labelledby="t d" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+<title id="t">NIVELES DE ACCESO</title>
+<desc id="d">NIVELES DE ACCESO</desc>
+<defs></defs>
+<rect x="1" y="1" width="1278" height="328" rx="16" fill="#101827" stroke="#1E2A3F" stroke-width="2"/>
+<text x="40" y="52" font-size="18" fill="#E6EDF7" font-weight="700" text-anchor="start" letter-spacing="3" >NIVELES DE ACCESO</text>
+<rect x="40" y="76" width="380" height="164" rx="12" fill="#0B0F1A" stroke="#FF7A59" stroke-opacity="0.55" stroke-width="2"/>
+<text x="60" y="108" font-size="20" fill="#FF7A59" font-weight="700" text-anchor="start" letter-spacing="4" >ROOT</text>
+<text x="60" y="130" font-size="14" fill="#8A9BB4" font-weight="400" text-anchor="start" letter-spacing="0" >Dueños principales</text>
+<text x="60" y="160" font-size="14" fill="#E6EDF7" font-weight="400" text-anchor="start" letter-spacing="0" >Definidos en owners.json</text>
+<text x="60" y="180" font-size="14" fill="#E6EDF7" font-weight="400" text-anchor="start" letter-spacing="0" >o en BOT_OWNERS</text>
+<text x="60" y="200" font-size="14" fill="#E6EDF7" font-weight="400" text-anchor="start" letter-spacing="0" >Todo, incluidos shell, eval,</text>
+<text x="60" y="220" font-size="14" fill="#E6EDF7" font-weight="400" text-anchor="start" letter-spacing="0" >update, restart y addowner</text>
+<rect x="450" y="76" width="380" height="164" rx="12" fill="#0B0F1A" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="2"/>
+<text x="470" y="108" font-size="20" fill="#22D3EE" font-weight="700" text-anchor="start" letter-spacing="4" >EXTRA</text>
+<text x="470" y="130" font-size="14" fill="#8A9BB4" font-weight="400" text-anchor="start" letter-spacing="0" >Dueños delegados</text>
+<text x="470" y="160" font-size="14" fill="#E6EDF7" font-weight="400" text-anchor="start" letter-spacing="0" >Se agregan con .addowner</text>
+<text x="470" y="180" font-size="14" fill="#E6EDF7" font-weight="400" text-anchor="start" letter-spacing="0" >Comandos de dueño normales</text>
+<text x="470" y="200" font-size="14" fill="#E6EDF7" font-weight="400" text-anchor="start" letter-spacing="0" >Sin comandos peligrosos</text>
+<rect x="860" y="76" width="380" height="164" rx="12" fill="#0B0F1A" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="2"/>
+<text x="880" y="108" font-size="20" fill="#22D3EE" font-weight="700" text-anchor="start" letter-spacing="4" >USUARIOS</text>
+<text x="880" y="130" font-size="14" fill="#8A9BB4" font-weight="400" text-anchor="start" letter-spacing="0" >Todos los demás</text>
+<text x="880" y="160" font-size="14" fill="#E6EDF7" font-weight="400" text-anchor="start" letter-spacing="0" >Comandos públicos</text>
+<text x="880" y="180" font-size="14" fill="#E6EDF7" font-weight="400" text-anchor="start" letter-spacing="0" >Comandos de grupo según su rol</text>
+<text x="880" y="200" font-size="14" fill="#E6EDF7" font-weight="400" text-anchor="start" letter-spacing="0" >En privado el bot los ignora</text>
+<rect x="40" y="262" width="1200" height="48" rx="10" fill="#0B0F1A" stroke="#FF7A59" stroke-opacity="0.55" stroke-width="2"/>
+<g fill="none" stroke="#FF7A59" stroke-width="2.4"><rect x="58" y="284" width="18" height="14" rx="2"/><path d="M62 284 v-5 a5 5 0 0 1 10 0 v5"/></g>
+<text x="92" y="292" font-size="15" fill="#FF7A59" font-weight="700" text-anchor="start" letter-spacing="2" >INTERRUPTOR .VIVO</text>
+<text x="317.72" y="292" font-size="13" fill="#E6EDF7" font-weight="400" text-anchor="start" letter-spacing="0" >24 h de actividad sin señal del dueño bloquean los comandos peligrosos hasta que escribe .vivo</text>
+
+</svg>
